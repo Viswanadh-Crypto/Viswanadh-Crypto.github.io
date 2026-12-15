@@ -1,0 +1,1 @@
+Upload the contents of this folder to Viswandh-Crypto.github.io. Enable Pages from main / root. Project links currently lead to the GitHub profile unless a competition link is available. The original resume is not included because it contains a personal phone number. Add assets/resume.pdf and update the resume link if you choose to publish it.
