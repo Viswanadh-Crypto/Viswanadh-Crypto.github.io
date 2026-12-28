@@ -33,3 +33,14 @@ navLinks.querySelectorAll('a').forEach(link => {
 });
 
 document.getElementById('year').textContent = `© ${new Date().getFullYear()}`;
+
+// V3.1 project filters
+const filterButtons = document.querySelectorAll('[data-filter]');
+const showcaseCards = document.querySelectorAll('#projects [data-category]');
+filterButtons.forEach(button => button.addEventListener('click', () => {
+  const selected = button.dataset.filter;
+  filterButtons.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+  let visible = 0;
+  showcaseCards.forEach(card => { card.hidden = selected !== 'All' && card.dataset.category !== selected; if (!card.hidden) visible++; });
+  document.querySelector('.filter-count').textContent = `${visible} project${visible === 1 ? '' : 's'} shown`;
+}));
