@@ -9,3 +9,6 @@ Preview locally: run `python -m http.server 8000` in this folder and visit http:
 
 ## V3.1
 Project filters, original schematic thumbnails, direct source links and notebook-backed LLM validation results. Other model scores are omitted until verified. Upload the three changed website files at the repository root.
+
+## V3.1.1
+Updated Streamlit RAG repository link and self-contained SVG project thumbnails. CSS and JS cache version bumped. Upload all four root files; preserve assets.
